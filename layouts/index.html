@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Site.Title }}</title>
+<meta name="description" content="{{ .Site.Params.description }}">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; margin: 0; padding: 3rem 1.25rem; line-height: 1.7; }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 2rem; margin-bottom: .25rem; }
+  h2 { margin-top: 2rem; font-size: 1.2rem; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <p><a href="https://github.com/ichinokawa7">github.com/ichinokawa7</a></p>
+</main>
+</body>
+</html>

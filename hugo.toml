@@ -1,0 +1,6 @@
+baseURL = "https://ichinokawa7.github.io/"
+languageCode = "en"
+title = "Shigemi Ichinokawa"
+
+[params]
+  description = "Electrical design engineer based in Sayama, Saitama, Japan."
